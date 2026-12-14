@@ -1,0 +1,10 @@
+[info]
+title=Exit on Last Tab
+desc=Exits CudaText when the last tab is closed
+type=cudatext-plugin
+subdir=cuda_exit_on_last_tab
+homepage=https://github.com/CudaText-addons/cuda_exit_on_last_tab
+
+[item1]
+section=events
+events=on_start2,on_close_pre,on_tab_add,on_exit_pre
