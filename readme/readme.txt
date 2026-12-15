@@ -11,5 +11,7 @@ Behavior:
 - Cancel leaves the document and application open.
 - No polling and no fixed post-close delay.
 
-Author: https://github.com/avmaksimov
+Authors:
+  Andrey, https://github.com/avmaksimov
+  Alexey Torgashin (CudaText)
 License: MIT
